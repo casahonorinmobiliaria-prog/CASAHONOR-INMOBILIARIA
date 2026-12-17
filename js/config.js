@@ -71,21 +71,15 @@ window.CASAHONOR = {
 
 window.CASAHONOR_PROPIEDADES = [
   { codigo:"CH-002", titulo:"Apartamento en venta, sector Bosques de San Luis, Torres Azules", op:"venta", tipo:"apartamento", tipoLabel:"Apartamento", ciudad:"Neiva", sector:"Bosques de San Luis", precio:110000000, habitaciones:3, "baños":1, area:48.8, parqueadero:1, estrato:2, vitrina:1, fotos:8 },
-  { codigo:"CH-004", titulo:"Apartamento en venta, sector Bosques de Ciprés", op:"venta", tipo:"apartamento", tipoLabel:"Apartamento", ciudad:"Neiva", sector:"Bosques de Ciprés", precio:135000000, habitaciones:3, "baños":1, area:46.5, parqueadero:1, estrato:2, fotos:13 },
   { codigo:"CH-005", titulo:"Casa en venta, sector Oasis", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Oasis", precio:150000000, habitaciones:3, "baños":1, area:78, parqueadero:1, estrato:2, fotos:8 },
   { codigo:"CH-007", titulo:"Casa en venta, sector Acacias 1ª etapa", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Acacias 1ª etapa", precio:180000000, habitaciones:9, "baños":3, area:84, parqueadero:1, estrato:2, fotos:5 },
   { codigo:"CH-009", titulo:"Casa en venta, sector Cámbulos", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Cámbulos", precio:220000000, habitaciones:3, "baños":2, area:0, parqueadero:0, estrato:2, fotos:8 },
-  // [VERIFICAR] La hoja dice 7.500 m²; en la web anterior figuraba con 115 m² y en Palermo.
-  { codigo:"CH-011", titulo:"Casa en venta, sector Coruña de Berdez", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Coruña de Berdez", precio:245000000, habitaciones:3, "baños":3, area:0, parqueadero:1, estrato:0, vitrina:6, fotos:6 },
-  { codigo:"CH-012", titulo:"Casa en venta, sector Villa Milena", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Villa Milena", precio:250000000, habitaciones:3, "baños":1, area:79, parqueadero:0, estrato:2, fotos:6 },
-  { codigo:"CH-013", titulo:"Casa en venta, sector Jardín / Villa Vieja", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Jardín / Villa Vieja", precio:250000000, habitaciones:7, "baños":7, area:175, parqueadero:0, estrato:2, fotos:6 },
-  { codigo:"CH-014", titulo:"Casa en venta, conjunto residencial San Valentín", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Conjunto San Valentín", precio:260000000, habitaciones:3, "baños":2, area:105, parqueadero:1, estrato:2, fotos:5 },
   { codigo:"CH-015", titulo:"Casa en venta, sector Salamanca", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Salamanca", precio:260000000, habitaciones:3, "baños":2, area:0, parqueadero:0, estrato:2, fotos:5 },
   { codigo:"CH-016", titulo:"Casa en venta, sector La Gaitana", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"La Gaitana", precio:270000000, habitaciones:5, "baños":3, area:119, parqueadero:1, estrato:3, fotos:8 },
-  // [VERIFICAR] La hoja dice 45,8 m²; la CH-014 del mismo conjunto tiene 105 m² por menos precio.
+  // [VERIFICAR] La hoja dice 45,8 m² y parqueadero comunal para una casa de $300M; no se publica el área hasta confirmarla.
   { codigo:"CH-017", titulo:"Casa en venta, conjunto residencial San Valentín", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Conjunto San Valentín", precio:300000000, habitaciones:3, "baños":2, area:0, parqueadero:0, estrato:2, fotos:8 },
   { codigo:"CH-019", titulo:"Casa en venta, sector Tesoro", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Tesoro", precio:320000000, habitaciones:3, "baños":3, area:0, parqueadero:0, estrato:2, fotos:5 },
-  { codigo:"CH-021", titulo:"Casa en venta, sector La Arboleda", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"La Arboleda", precio:350000000, habitaciones:4, "baños":3, area:0, parqueadero:0, estrato:3, fotos:8 },
+  { codigo:"CH-021", titulo:"Casa en venta, sector La Arboleda", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"La Arboleda", precio:350000000, habitaciones:4, "baños":3, area:72.66, parqueadero:0, estrato:3, fotos:8 },
   { codigo:"CH-022", titulo:"Casa en venta, sector Yahaira", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Yahaira", precio:450000000, habitaciones:5, "baños":3, area:84, parqueadero:0, estrato:2, fotos:10 },
   { codigo:"CH-023", titulo:"Casa en venta, sector Villa Milena", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Villa Milena", precio:450000000, habitaciones:7, "baños":4, area:90, parqueadero:2, estrato:2, fotos:8 },
   // [VERIFICAR] La hoja dice Neiva; en la web anterior la urbanización figuraba en Palermo.
@@ -93,13 +87,14 @@ window.CASAHONOR_PROPIEDADES = [
   { codigo:"CH-027", titulo:"Apartamento en venta, conjunto residencial Prados del Sauce", op:"venta", tipo:"apartamento", tipoLabel:"Apartamento", ciudad:"Neiva", sector:"Prados del Sauce", precio:148000000, habitaciones:3, "baños":1, area:50.32, parqueadero:1, estrato:2, fotos:10 },
   { codigo:"CH-028", titulo:"Casa en venta, sector San Luis de la Paz", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"San Luis de la Paz", precio:155000000, habitaciones:3, "baños":1, area:84, parqueadero:0, estrato:2, fotos:7 },
   { codigo:"CH-029", titulo:"Apartamento en venta, sector Altico, edificio El Mundo", op:"venta", tipo:"apartamento", tipoLabel:"Apartamento", ciudad:"Neiva", sector:"Altico", precio:320000000, habitaciones:4, "baños":1, area:80, parqueadero:1, estrato:4, fotos:0 },
-  { codigo:"CH-031", titulo:"Casa en venta, sector San Jorge 1ª etapa", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"San Jorge 1ª etapa", precio:220000000, habitaciones:3, "baños":1, area:84, parqueadero:1, estrato:2, vitrina:5, fotos:8 },
   { codigo:"CH-032", titulo:"Apartamento en venta, sector Bosques de San Luis, 5º piso", op:"venta", tipo:"apartamento", tipoLabel:"Apartamento", ciudad:"Neiva", sector:"Bosques de San Luis", precio:95000000, habitaciones:3, "baños":1, area:43.88, parqueadero:2, estrato:2, vitrina:2, fotos:6 },
-  { codigo:"CH-034", titulo:"Apartamento en venta, conjunto residencial San Telmo", op:"venta", tipo:"apartamento", tipoLabel:"Apartamento", ciudad:"Neiva", sector:"Conjunto San Telmo", precio:168000000, habitaciones:3, "baños":2, area:65.72, parqueadero:1, estrato:2, fotos:8 },
   { codigo:"CH-039", titulo:"Casa en venta, sector Santa Ana, Álamos Norte", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Álamos Norte", precio:320000000, habitaciones:4, "baños":2, area:122, parqueadero:1, estrato:2, destacada:true, fotos:10 },
-  // Carpeta de Drive "CH-039 Casa Santa Isabel (150M)": otra casa, distinta de CH-037. Aún sin fila en la hoja de venta;
+  // Carpeta de Drive "CH-039 Casa Santa Isabel (150M)". La hoja de venta (dic 2026) la registra como "Santa Isabel 2" con 4 habitaciones.
   // Datos del aviso enviado por el usuario (6 nov 2026). "Parqueadero para moto": no se publica.
-  { codigo:"CH-041", titulo:"Casa en venta, sector Santa Isabel", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Santa Isabel", precio:150000000, habitaciones:3, "baños":1, area:76.56, parqueadero:0, estrato:0, fotos:6 },
+  { codigo:"CH-041", titulo:"Casa en venta, sector Santa Isabel", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Santa Isabel", precio:150000000, habitaciones:4, "baños":1, area:76.56, parqueadero:0, estrato:0, fotos:6 },
   // Precio de venta $76M indicado por el usuario (6 nov 2026); la hoja de venta solo trae el PVF.
-  { codigo:"CH-042", titulo:"Casa en venta, sector Pozo Azul", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Pozo Azul", precio:76000000, habitaciones:4, "baños":1, area:0, parqueadero:0, estrato:2, fotos:11 }
+  { codigo:"CH-042", titulo:"Casa en venta, sector Pozo Azul", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"Pozo Azul", precio:76000000, habitaciones:4, "baños":1, area:0, parqueadero:0, estrato:2, fotos:11 },
+  // Nuevas en la hoja de venta (dic 2026), sin carpeta de fotos todavía: salen con "Fotos pronto".
+  { codigo:"CH-043", titulo:"Casa en venta, sector San Jorge 2ª etapa", op:"venta", tipo:"casa", tipoLabel:"Casa", ciudad:"Neiva", sector:"San Jorge 2ª etapa", precio:230000000, habitaciones:3, "baños":1, area:84, parqueadero:0, estrato:0, fotos:0 },
+  { codigo:"CH-044", titulo:"Apartamento en venta, sector Julián Huertas", op:"venta", tipo:"apartamento", tipoLabel:"Apartamento", ciudad:"Ibagué", sector:"Julián Huertas", precio:158000000, habitaciones:3, "baños":2, area:57.47, parqueadero:1, estrato:0, fotos:0 }
 ];
